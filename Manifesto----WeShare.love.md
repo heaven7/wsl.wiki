@@ -3,9 +3,11 @@
 
 What is all possible by sharing love? Imagine a world driven by love. We want to make it possible, that this power can act in our daily life with each other.
 It's a social experiment: Is it possible to build up a social network where all can live in a self-sustaining, healing environment where all is done and driven by love?
+
 All actions on this platform are heart actions. With the power of your heart, you can help, ask for help, teach and learn and help to create a world simply made by love. 
 
 We want to walk a bit another and a more natural way how to life and create together. We strongly believe in the power of the heart, the trust and the power of openness.
+
 A supply of basic needs we want to build up, which covers food up to self-realization.
 We want to setup an alternative, where communities can sustain themselves, ideas and projects can be realized and where you can rediscover yourself! 
 
